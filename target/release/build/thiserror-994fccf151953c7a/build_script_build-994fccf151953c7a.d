@@ -1,0 +1,5 @@
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\release\build\thiserror-994fccf151953c7a\build_script_build-994fccf151953c7a.d: C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-1.0.69\build.rs
+
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\release\build\thiserror-994fccf151953c7a\build_script_build-994fccf151953c7a.exe: C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-1.0.69\build.rs
+
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-1.0.69\build.rs:

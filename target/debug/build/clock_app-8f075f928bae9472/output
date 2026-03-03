@@ -1,0 +1,10 @@
+cargo:rerun-if-changed=C:\Users\Rinne\Desktop\Project\Rust\Time\target\debug\build\SLINT_DEFAULT_STYLE.txt
+cargo:rerun-if-changed=C:\Users\Rinne\Desktop\Project\Rust\Time\src/app.slint
+cargo:rerun-if-env-changed=SLINT_STYLE
+cargo:rerun-if-env-changed=SLINT_FONT_SIZES
+cargo:rerun-if-env-changed=SLINT_SCALE_FACTOR
+cargo:rerun-if-env-changed=SLINT_ASSET_SECTION
+cargo:rerun-if-env-changed=SLINT_EMBED_RESOURCES
+cargo:rerun-if-env-changed=SLINT_EMIT_DEBUG_INFO
+cargo:rerun-if-env-changed=SLINT_LIVE_PREVIEW
+cargo:rustc-env=SLINT_INCLUDE_GENERATED=C:\Users\Rinne\Desktop\Project\Rust\Time\target\debug\build\clock_app-8f075f928bae9472\out\app.rs

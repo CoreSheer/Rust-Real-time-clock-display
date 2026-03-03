@@ -1,0 +1,14 @@
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\release\deps\thiserror-9f34259861ddd67b.d: C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\lib.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\aserror.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\display.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\var.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\private.rs C:\Users\Rinne\Desktop\Project\Rust\Time\target\release\build\thiserror-dad860774c17f130\out/private.rs
+
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\release\deps\libthiserror-9f34259861ddd67b.rlib: C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\lib.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\aserror.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\display.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\var.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\private.rs C:\Users\Rinne\Desktop\Project\Rust\Time\target\release\build\thiserror-dad860774c17f130\out/private.rs
+
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\release\deps\libthiserror-9f34259861ddd67b.rmeta: C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\lib.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\aserror.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\display.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\var.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\private.rs C:\Users\Rinne\Desktop\Project\Rust\Time\target\release\build\thiserror-dad860774c17f130\out/private.rs
+
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\lib.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\aserror.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\display.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\var.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\private.rs:
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\release\build\thiserror-dad860774c17f130\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\Rinne\\Desktop\\Project\\Rust\\Time\\target\\release\\build\\thiserror-dad860774c17f130\\out

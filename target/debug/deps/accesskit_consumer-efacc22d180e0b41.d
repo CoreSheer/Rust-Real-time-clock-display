@@ -1,0 +1,10 @@
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\debug\deps\accesskit_consumer-efacc22d180e0b41.d: C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\lib.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\tree.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\node.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\filters.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\iterators.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\text.rs
+
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\debug\deps\libaccesskit_consumer-efacc22d180e0b41.rmeta: C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\lib.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\tree.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\node.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\filters.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\iterators.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\text.rs
+
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\lib.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\tree.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\node.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\filters.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\iterators.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.32.0\src\text.rs:

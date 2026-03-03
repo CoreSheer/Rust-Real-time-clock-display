@@ -1,0 +1,437 @@
+import { Button, LineEdit, VerticalBox, HorizontalBox } from "std-widgets.slint";
+
+export global Logic {
+    callback get-local-time() -> string;
+    callback get-beijing-time() -> string;
+    callback get-utc-time() -> string;
+    callback get-timezone() -> string;
+    callback get-weekday() -> string;
+    callback network-sync() -> string;
+}
+
+export component MainWindow inherits Window {
+    title: "时钟计时器";
+    preferred-width: 480px;
+    preferred-height: 400px;
+    background: #1a1a2e;
+    
+    in-out property <int> current-page: 0;
+    in-out property <string> display-time: "00:00:00";
+    in-out property <string> local-time: "";
+    in-out property <string> beijing-time: "";
+    in-out property <string> utc-time: "";
+    in-out property <string> timezone-info: "";
+    in-out property <string> weekday-info: "";
+    in-out property <string> stopwatch-time: "00:00:00";
+    in-out property <string> stopwatch-ms: "000";
+    in-out property <string> stopwatch-status: "已暂停";
+    in-out property <string> countdown-input: "5";
+    in-out property <string> countdown-time: "00:00";
+    in-out property <string> network-result: "点击按钮开始校准";
+    in-out property <bool> stopwatch-running: false;
+    in-out property <bool> countdown-running: false;
+    
+    callback start-clock();
+    callback stop-clock();
+    callback stopwatch-toggle();
+    callback stopwatch-reset();
+    callback countdown-start();
+    callback countdown-pause();
+    callback countdown-reset();
+    callback sync-network();
+    
+    if current-page == 0: Rectangle {
+        x: 20px; y: 20px; width: parent.width - 40px; height: parent.height - 40px;
+        
+        VerticalBox {
+            spacing: 20px;
+            
+            Text {
+                text: "时钟计时器";
+                font-size: 28px;
+                font-weight: 700;
+                color: #e94560;
+                horizontal-alignment: center;
+            }
+            
+            HorizontalBox {
+                spacing: 15px;
+                
+                Button {
+                    text: "实时时钟";
+                    width: 130px;
+                    height: 60px;
+                    clicked => { current-page = 1; root.start-clock(); }
+                }
+                Button {
+                    text: "时区信息";
+                    width: 130px;
+                    height: 60px;
+                    clicked => { current-page = 2; root.start-clock(); }
+                }
+                Button {
+                    text: "网络校时";
+                    width: 130px;
+                    height: 60px;
+                    clicked => { current-page = 3; }
+                }
+            }
+            
+            HorizontalBox {
+                spacing: 15px;
+                
+                Button {
+                    text: "秒表计时";
+                    width: 130px;
+                    height: 60px;
+                    clicked => { current-page = 4; }
+                }
+                Button {
+                    text: "倒计时";
+                    width: 130px;
+                    height: 60px;
+                    clicked => { current-page = 5; }
+                }
+            }
+            
+            Rectangle { vertical-stretch: 1; }
+            
+            Button {
+                text: "退出程序";
+                width: 120px;
+                height: 45px;
+                clicked => { root.stop-clock(); current-page = 99; }
+            }
+        }
+    }
+    
+    if current-page == 1: Rectangle {
+        x: 20px; y: 20px; width: parent.width - 40px; height: parent.height - 40px;
+        
+        VerticalBox {
+            spacing: 15px;
+            
+            Text {
+                text: "实时时钟";
+                font-size: 24px;
+                font-weight: 600;
+                color: #e94560;
+                horizontal-alignment: center;
+            }
+            
+            Rectangle {
+                background: #16213e;
+                border-radius: 15px;
+                height: 80px;
+                
+                Text {
+                    text: display-time;
+                    font-size: 40px;
+                    font-weight: 700;
+                    color: #0f3460;
+                    horizontal-alignment: center;
+                    vertical-alignment: center;
+                }
+            }
+            
+            VerticalBox {
+                spacing: 8px;
+                
+                Text {
+                    text: "系统时区: " + timezone-info;
+                    font-size: 14px;
+                    color: #eee;
+                }
+                Text {
+                    text: "当地时间: " + local-time;
+                    font-size: 14px;
+                    color: #eee;
+                }
+                Text {
+                    text: "北京时间: " + beijing-time;
+                    font-size: 14px;
+                    color: #eee;
+                }
+                Text {
+                    text: "UTC时间: " + utc-time;
+                    font-size: 14px;
+                    color: #eee;
+                }
+                Text {
+                    text: "星期: " + weekday-info;
+                    font-size: 14px;
+                    color: #eee;
+                }
+            }
+            
+            Rectangle { vertical-stretch: 1; }
+            
+            Button {
+                text: "返回主菜单";
+                width: 120px;
+                height: 45px;
+                clicked => { root.stop-clock(); current-page = 0; }
+            }
+        }
+    }
+    
+    if current-page == 2: Rectangle {
+        x: 20px; y: 20px; width: parent.width - 40px; height: parent.height - 40px;
+        
+        VerticalBox {
+            spacing: 15px;
+            
+            Text {
+                text: "时区信息";
+                font-size: 24px;
+                font-weight: 600;
+                color: #e94560;
+                horizontal-alignment: center;
+            }
+            
+            Rectangle {
+                background: #16213e;
+                border-radius: 10px;
+                height: 200px;
+                
+                VerticalBox {
+                    spacing: 10px;
+                    
+                    Text {
+                        text: "系统时区: " + timezone-info;
+                        font-size: 15px;
+                        color: #eee;
+                    }
+                    Text {
+                        text: "当地时间: " + local-time;
+                        font-size: 15px;
+                        color: #eee;
+                    }
+                    Text {
+                        text: "北京时间: " + beijing-time;
+                        font-size: 15px;
+                        color: #eee;
+                    }
+                    Text {
+                        text: "UTC时间: " + utc-time;
+                        font-size: 15px;
+                        color: #eee;
+                    }
+                    Text {
+                        text: "星期: " + weekday-info;
+                        font-size: 15px;
+                        color: #eee;
+                    }
+                }
+            }
+            
+            Rectangle { vertical-stretch: 1; }
+            
+            Button {
+                text: "返回主菜单";
+                width: 120px;
+                height: 45px;
+                clicked => { root.stop-clock(); current-page = 0; }
+            }
+        }
+    }
+    
+    if current-page == 3: Rectangle {
+        x: 20px; y: 20px; width: parent.width - 40px; height: parent.height - 40px;
+        
+        VerticalBox {
+            spacing: 15px;
+            
+            Text {
+                text: "网络校时";
+                font-size: 24px;
+                font-weight: 600;
+                color: #e94560;
+                horizontal-alignment: center;
+            }
+            
+            Rectangle {
+                background: #16213e;
+                border-radius: 10px;
+                height: 150px;
+                
+                Text {
+                    text: network-result;
+                    font-size: 13px;
+                    color: #eee;
+                    horizontal-alignment: center;
+                    vertical-alignment: center;
+                    wrap: word-wrap;
+                }
+            }
+            
+            HorizontalBox {
+                spacing: 15px;
+                
+                Button {
+                    text: "校准时间";
+                    width: 120px;
+                    height: 45px;
+                    clicked => { sync-network(); }
+                }
+                Button {
+                    text: "返回主菜单";
+                    width: 120px;
+                    height: 45px;
+                    clicked => { current-page = 0; }
+                }
+            }
+            
+            Rectangle { vertical-stretch: 1; }
+        }
+    }
+    
+    if current-page == 4: Rectangle {
+        x: 20px; y: 20px; width: parent.width - 40px; height: parent.height - 40px;
+        
+        VerticalBox {
+            spacing: 15px;
+            
+            Text {
+                text: "秒表计时器";
+                font-size: 24px;
+                font-weight: 600;
+                color: #e94560;
+                horizontal-alignment: center;
+            }
+            
+            Rectangle {
+                background: #16213e;
+                border-radius: 15px;
+                height: 100px;
+                
+                VerticalBox {
+                    Text {
+                        text: stopwatch-time;
+                        font-size: 42px;
+                        font-weight: 700;
+                        color: #0f3460;
+                        horizontal-alignment: center;
+                    }
+                    Text {
+                        text: "." + stopwatch-ms;
+                        font-size: 20px;
+                        color: #e94560;
+                        horizontal-alignment: center;
+                    }
+                }
+            }
+            
+            Text {
+                text: "状态: " + stopwatch-status;
+                font-size: 14px;
+                color: #aaa;
+                horizontal-alignment: center;
+            }
+            
+            HorizontalBox {
+                spacing: 12px;
+                
+                Button {
+                    text: stopwatch-running ? "暂停" : "开始";
+                    width: 90px;
+                    height: 42px;
+                    clicked => { stopwatch-toggle(); }
+                }
+                Button {
+                    text: "重置";
+                    width: 90px;
+                    height: 42px;
+                    clicked => { stopwatch-reset(); }
+                }
+                Button {
+                    text: "返回";
+                    width: 90px;
+                    height: 42px;
+                    clicked => { current-page = 0; }
+                }
+            }
+            
+            Rectangle { vertical-stretch: 1; }
+        }
+    }
+    
+    if current-page == 5: Rectangle {
+        x: 20px; y: 20px; width: parent.width - 40px; height: parent.height - 40px;
+        
+        VerticalBox {
+            spacing: 15px;
+            
+            Text {
+                text: "倒计时器";
+                font-size: 24px;
+                font-weight: 600;
+                color: #e94560;
+                horizontal-alignment: center;
+            }
+            
+            HorizontalBox {
+                spacing: 10px;
+                
+                Text {
+                    text: "分钟数:";
+                    font-size: 14px;
+                    color: #eee;
+                }
+                LineEdit {
+                    width: 100px;
+                    height: 35px;
+                    text: countdown-input;
+                    edited => { countdown-input = self.text; }
+                    enabled: !countdown-running;
+                }
+            }
+            
+            Rectangle {
+                background: #16213e;
+                border-radius: 15px;
+                height: 80px;
+                
+                Text {
+                    text: countdown-time;
+                    font-size: 38px;
+                    font-weight: 700;
+                    color: #0f3460;
+                    horizontal-alignment: center;
+                    vertical-alignment: center;
+                }
+            }
+            
+            HorizontalBox {
+                spacing: 12px;
+                
+                Button {
+                    text: countdown-running ? "暂停" : "开始";
+                    width: 80px;
+                    height: 42px;
+                    clicked => {
+                        if (countdown-running) {
+                            countdown-pause();
+                        } else {
+                            countdown-start();
+                        }
+                    }
+                }
+                Button {
+                    text: "重置";
+                    width: 80px;
+                    height: 42px;
+                    clicked => { countdown-reset(); }
+                }
+                Button {
+                    text: "返回";
+                    width: 80px;
+                    height: 42px;
+                    clicked => { current-page = 0; }
+                }
+            }
+            
+            Rectangle { vertical-stretch: 1; }
+        }
+    }
+}

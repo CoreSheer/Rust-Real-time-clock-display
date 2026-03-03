@@ -1,0 +1,11 @@
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\debug\deps\parse_zoneinfo-53e5dbcb9a3edf9c.d: C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\lib.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\line.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\structure.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\table.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\transitions.rs
+
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\debug\deps\libparse_zoneinfo-53e5dbcb9a3edf9c.rlib: C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\lib.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\line.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\structure.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\table.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\transitions.rs
+
+C:\Users\Rinne\Desktop\Project\Rust\Time\target\debug\deps\libparse_zoneinfo-53e5dbcb9a3edf9c.rmeta: C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\lib.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\line.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\structure.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\table.rs C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\transitions.rs
+
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\lib.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\line.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\structure.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\table.rs:
+C:\Users\Rinne\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\parse-zoneinfo-0.3.1\src\transitions.rs:
